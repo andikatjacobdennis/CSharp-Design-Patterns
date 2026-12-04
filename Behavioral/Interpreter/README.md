@@ -1,0 +1,48 @@
+# Interpreter
+
+▶ **Watch the lesson:** [Interpreter in C# Explained: Build a Tiny Calculator Language](https://www.youtube.com/watch?v=Kvz63qKKv4E)
+
+Our calculator says 2 + 3 * 4 is 20. We run real code with that bug, see why reading left to right can't handle precedence, and fix it with the Interpreter pattern: one class for each rule of the language, and each sentence as a tree that evaluates itself. Then we add subtraction with one class, and look at expression trees in .NET. Three interview questions at the end, with time to think.
+
+## The code
+
+Every file here is exactly the code shown in the video.
+
+| Folder | What it is |
+|---|---|
+| [`before/Calc`](before/Calc) | The program with the bug, as the video starts: read it left to right |
+| [`after/Calc`](after/Calc) | The fix: one class for each rule of the language |
+| [`extended/Calc`](extended/Calc) | The fix, with the new request added: the subtraction request (one new class, one parser change) |
+| [`Interpreter.Tests`](Interpreter.Tests) | MSTest tests: the pattern's rules, and what each version prints |
+
+## Run it
+
+From this folder:
+
+```
+cd before/Calc
+dotnet run
+cd ../..
+
+cd after/Calc
+dotnet run
+cd ../..
+
+cd extended/Calc
+dotnet run
+cd ../..
+```
+
+## Test it
+
+```
+dotnet test Interpreter.Tests
+```
+
+## Try it yourself
+
+1. Reproduce the bug: evaluate 2 + 3 * 4 from left to right.
+2. Make Number, Add and Multiply expressions, and a small parser that builds the tree.
+3. Add Subtract, and check 10 - 2 - 3.
+
+Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.

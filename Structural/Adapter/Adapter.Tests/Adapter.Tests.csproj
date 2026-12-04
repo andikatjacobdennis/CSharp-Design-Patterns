@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Tests for the Adapter lesson. The unit tests compile the classes of the final version (extended\Payments) into
+       this project, so they can use them directly; the output tests run each version of the program, as the video
+       does, and check that it prints what the video shows. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MSTest" Version="4.0.2" />
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\extended\Payments\*.cs" Exclude="..\extended\Payments\Program.cs" LinkBase="Lesson" />
+    <Compile Include="..\..\..\TestSupport\Lesson.cs" Link="Lesson.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\before\Payments\Payments.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\after\Payments\Payments.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\extended\Payments\Payments.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyMetadata Include="LessonFolder" Value="$(MSBuildProjectDirectory)\.." />
+    <AssemblyMetadata Include="Project" Value="Payments" />
+    <AssemblyMetadata Include="Configuration" Value="$(Configuration)" />
+  </ItemGroup>
+</Project>
