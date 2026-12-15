@@ -1,12 +1,17 @@
 # Iterator
 
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Interpreter](../../Behavioral/Interpreter) · [Mediator →](../../Behavioral/Mediator)</sub>
+
+<a href="https://www.youtube.com/watch?v=E6yj3bbfig8"><img src="https://img.youtube.com/vi/E6yj3bbfig8/maxresdefault.jpg" width="560" alt="Watch the lesson: Iterator in C# Explained: IEnumerable, yield return, and a Playlist Bug"></a>
+
 ▶ **Watch the lesson:** [Iterator in C# Explained: IEnumerable, yield return, and a Playlist Bug](https://www.youtube.com/watch?v=E6yj3bbfig8)
 
 Viewing a playlist A to Z quietly changes the order it plays in. We run real code with that bug, see why handing out the List let a screen sort the playlist itself, and fix it with the Iterator pattern, which C# has built in: IEnumerable, GetEnumerator and yield return. Then lazy iteration, and what happens when you change a List while looping over it. Three interview questions at the end, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -40,4 +45,9 @@ dotnet test Iterator.Tests
 2. Make the list private, implement `IEnumerable<string>` with yield return, and give the A to Z screen an `IEnumerable<string>` that it sorts with Order().
 3. Add a Backwards() method with yield return.
 
-Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+> [!NOTE]
+> **Setup:** a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+
+---
+
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Interpreter](../../Behavioral/Interpreter) · [Mediator →](../../Behavioral/Mediator)</sub>

@@ -1,12 +1,17 @@
 # Decorator
 
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Composite](../../Structural/Composite) · [Facade →](../../Structural/Facade)</sub>
+
+<a href="https://www.youtube.com/watch?v=bjV5zLPAso4"><img src="https://img.youtube.com/vi/bjV5zLPAso4/maxresdefault.jpg" width="560" alt="Watch the lesson: Decorator in C# Explained: Add Caching and Logging Without Touching the Class"></a>
+
 ▶ **Watch the lesson:** [Decorator in C# Explained: Add Caching and Logging Without Touching the Class](https://www.youtube.com/watch?v=bjV5zLPAso4)
 
 The product page may show a saved price; checkout must not. It did. We run real code with that bug, see how caching built into the service (with a flag nobody remembered) caused it, and fix it with the Decorator pattern: the core does one job, and caching and logging are wrappers each caller chooses. Then why the order of wrappers matters, and the decorators already in .NET. Three interview questions at the end, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -40,4 +45,9 @@ dotnet test Decorator.Tests
 2. Split it: a core SupplierPrices, plus CachedPrices and LoggedPrices that wrap any IPriceService.
 3. Wrap them in both orders, and compare the log.
 
-Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+> [!NOTE]
+> **Setup:** a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+
+---
+
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Composite](../../Structural/Composite) · [Facade →](../../Structural/Facade)</sub>

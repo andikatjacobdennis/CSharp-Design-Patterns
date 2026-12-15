@@ -1,12 +1,17 @@
 # Adapter
 
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Prototype](../../Creational/Prototype) · [Bridge →](../../Structural/Bridge)</sub>
+
+<a href="https://www.youtube.com/watch?v=giufuzYdNO4"><img src="https://img.youtube.com/vi/giufuzYdNO4/maxresdefault.jpg" width="560" alt="Watch the lesson: Why Did This £49.99 Order Charge Only 49p? · C# Adapter Pattern"></a>
+
 ▶ **Watch the lesson:** [Why Did This £49.99 Order Charge Only 49p? · C# Adapter Pattern](https://www.youtube.com/watch?v=giufuzYdNO4)
 
 An order of £49.99 is charged as 49p. We run real code with that bug, see how calling a payment partner's client directly caused it, and fix it with the Adapter pattern: one small class that converts our decimal amounts to their pence, once. Then a fake gateway for tests, and the honest limits of adapters. Three interview questions at the end, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -45,4 +50,9 @@ dotnet test Adapter.Tests
 2. Define IPaymentGateway, and write an adapter that converts and calls the partner.
 3. Give Checkout a FakeGateway and run it with no real payments.
 
-Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+> [!NOTE]
+> **Setup:** a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+
+---
+
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Prototype](../../Creational/Prototype) · [Bridge →](../../Structural/Bridge)</sub>

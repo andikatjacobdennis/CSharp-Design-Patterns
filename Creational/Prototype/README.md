@@ -1,12 +1,17 @@
 # Prototype
 
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Builder](../../Creational/Builder) · [Adapter →](../../Structural/Adapter)</sub>
+
+<a href="https://www.youtube.com/watch?v=qk_vTJkXmfc"><img src="https://img.youtube.com/vi/qk_vTJkXmfc/maxresdefault.jpg" width="560" alt="Watch the lesson: Prototype in C# Explained: Shallow Copy vs Deep Copy, the Bug Interviewers Love"></a>
+
 ▶ **Watch the lesson:** [Prototype in C# Explained: Shallow Copy vs Deep Copy, the Bug Interviewers Love](https://www.youtube.com/watch?v=qk_vTJkXmfc)
 
 We copy last week's meeting, add someone to the copy, and they show up in the original too. We run real code with that bug, see exactly why a shallow copy caused it, and fix it with the Prototype pattern: the object copies itself, copying what can change and sharing what can't. Then templates, and the .NET facts interviewers ask about: ICloneable, Array.Clone and records' with expressions. Three interview questions at the end, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -45,4 +50,9 @@ dotnet test Prototype.Tests
 2. Add a Clone method that gives the copy its own list and shares the immutable room.
 3. Keep templates in a dictionary and clone them.
 
-Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+> [!NOTE]
+> **Setup:** a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+
+---
+
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Builder](../../Creational/Builder) · [Adapter →](../../Structural/Adapter)</sub>

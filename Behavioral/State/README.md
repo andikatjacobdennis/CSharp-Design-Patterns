@@ -1,12 +1,17 @@
 # State
 
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Observer](../../Behavioral/Observer) · [Strategy →](../../Behavioral/Strategy)</sub>
+
+<a href="https://www.youtube.com/watch?v=fsIo678-unM"><img src="https://img.youtube.com/vi/fsIo678-unM/maxresdefault.jpg" width="560" alt="Watch the lesson: State in C# Explained: An Order Workflow Without the Switch Statements"></a>
+
 ▶ **Watch the lesson:** [State in C# Explained: An Order Workflow Without the Switch Statements](https://www.youtube.com/watch?v=fsIo678-unM)
 
 A customer cancels an order that's already on the delivery van, and the system refunds them. We run real code with that bug, see how a default branch quietly allowed it, and fix it with the State pattern: one class for each status, refusing every action by default and allowing only what makes sense. Then we add delivery, and compare state with strategy. Three interview questions at the end, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -40,4 +45,9 @@ dotnet test State.Tests
 2. Make an OrderState base class that refuses everything, and one class per state.
 3. Add Delivered, allowed only from Shipped.
 
-Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+> [!NOTE]
+> **Setup:** a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+
+---
+
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Observer](../../Behavioral/Observer) · [Strategy →](../../Behavioral/Strategy)</sub>

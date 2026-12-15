@@ -1,12 +1,17 @@
 # Strategy
 
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← State](../../Behavioral/State) · [Template Method →](../../Behavioral/Template)</sub>
+
+<a href="https://www.youtube.com/watch?v=q2sfsntsJ2U"><img src="https://img.youtube.com/vi/q2sfsntsJ2U/maxresdefault.jpg" width="560" alt="Watch the lesson: Strategy in C# Explained: Swap the Rule, Not the Code"></a>
+
 ▶ **Watch the lesson:** [Strategy in C# Explained: Swap the Rule, Not the Code](https://www.youtube.com/watch?v=q2sfsntsJ2U)
 
 A new overnight shipping option went live, and it was free, by accident. We run real code with that bug, see how a default branch in a switch swallowed the missing price, and fix it with the Strategy pattern: each option is a class with its own price rule, so an option can't exist without one. Then when a lambda is enough, and the strategies in .NET sorting and LINQ. Three interview questions at the end, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -45,4 +50,9 @@ dotnet test Strategy.Tests
 2. Make IShippingOption, one class for each option, and a Checkout that uses whichever it's given.
 3. Add same-day delivery with one class.
 
-Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+> [!NOTE]
+> **Setup:** a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+
+---
+
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← State](../../Behavioral/State) · [Template Method →](../../Behavioral/Template)</sub>

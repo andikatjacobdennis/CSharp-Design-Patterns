@@ -1,12 +1,17 @@
 # Chain of Responsibility
 
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Proxy](../../Structural/Proxy) · [Command →](../../Behavioral/Command)</sub>
+
+<a href="https://www.youtube.com/watch?v=JaUIW4ffG7E"><img src="https://img.youtube.com/vi/JaUIW4ffG7E/maxresdefault.jpg" width="560" alt="Watch the lesson: Chain of Responsibility in C# Explained: Expense Approvals, Step by Step"></a>
+
 ▶ **Watch the lesson:** [Chain of Responsibility in C# Explained: Expense Approvals, Step by Step](https://www.youtube.com/watch?v=JaUIW4ffG7E)
 
 Company rule: over 20,000 goes to the board. A 50,000 expense was approved by the director instead. We run real code with that bug, see why the board's else-if could never run, and fix it with the Chain of Responsibility pattern: approvers in a line, each stating its own limit, passing what it can't approve to the next. Then what happens when nobody handles a request, and the middleware pipeline every .NET web app uses. Three interview questions at the end, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -45,4 +50,9 @@ dotnet test ChainOfResponsibility.Tests
 2. Make an Approver base class with a link to the next one, and four approvers with their own limits.
 3. Let Finance approve over 5,000 and up to 10,000: one class, and one more link before the director.
 
-Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+> [!NOTE]
+> **Setup:** a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+
+---
+
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Proxy](../../Structural/Proxy) · [Command →](../../Behavioral/Command)</sub>

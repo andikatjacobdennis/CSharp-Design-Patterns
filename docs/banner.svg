@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="bt bd">
+  <title id="bt">Design Patterns in C#</title>
+  <desc id="bd">The code from the Design Patterns in C# video series: 24 videos, all 23 classic patterns, each fixing a real bug, with tests for every lesson.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="0.55" stop-color="#16224a"/><stop offset="1" stop-color="#3b2470"/></linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.45"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.22"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }</style>
+  <rect width="1000" height="300" rx="18" fill="url(#sky)"/>
+  <rect width="1000" height="300" rx="18" fill="url(#glow)"/>
+  <text x="48" y="64" font-size="13" font-weight="700" letter-spacing="3" fill="#79c0ff">AJDCODE · INTERVIEW REVISION</text>
+  <text x="46" y="124" font-size="46" font-weight="800" fill="#ffffff">Design Patterns in C#</text>
+  <text x="48" y="162" font-size="20" fill="#c9d1d9">All 23 classic patterns, each fixing a real bug</text>
+  <text x="640" y="66" font-size="12" letter-spacing="1" fill="#8b949e">CREATIONAL · 5</text>
+  <rect x="640" y="74" width="18" height="18" rx="4" fill="#d29922" fill-opacity="0.85"/>
+  <rect x="664" y="74" width="18" height="18" rx="4" fill="#d29922" fill-opacity="0.85"/>
+  <rect x="688" y="74" width="18" height="18" rx="4" fill="#d29922" fill-opacity="0.85"/>
+  <rect x="712" y="74" width="18" height="18" rx="4" fill="#d29922" fill-opacity="0.85"/>
+  <rect x="736" y="74" width="18" height="18" rx="4" fill="#d29922" fill-opacity="0.85"/>
+  <text x="640" y="116" font-size="12" letter-spacing="1" fill="#8b949e">STRUCTURAL · 7</text>
+  <rect x="640" y="124" width="18" height="18" rx="4" fill="#3fb950" fill-opacity="0.85"/>
+  <rect x="664" y="124" width="18" height="18" rx="4" fill="#3fb950" fill-opacity="0.85"/>
+  <rect x="688" y="124" width="18" height="18" rx="4" fill="#3fb950" fill-opacity="0.85"/>
+  <rect x="712" y="124" width="18" height="18" rx="4" fill="#3fb950" fill-opacity="0.85"/>
+  <rect x="736" y="124" width="18" height="18" rx="4" fill="#3fb950" fill-opacity="0.85"/>
+  <rect x="760" y="124" width="18" height="18" rx="4" fill="#3fb950" fill-opacity="0.85"/>
+  <rect x="784" y="124" width="18" height="18" rx="4" fill="#3fb950" fill-opacity="0.85"/>
+  <text x="640" y="166" font-size="12" letter-spacing="1" fill="#8b949e">BEHAVIORAL · 11</text>
+  <rect x="640" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="664" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="688" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="712" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="736" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="760" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="784" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="808" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="832" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="856" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <rect x="880" y="174" width="18" height="18" rx="4" fill="#58a6ff" fill-opacity="0.85"/>
+  <text x="640" y="218" font-size="0"> </text>
+    <rect x="48" y="214" width="129" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#ff7b72" stroke-opacity="0.85"/><text x="112.5" y="237" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">▶ 24 videos</text>
+    <rect x="189" y="214" width="258" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#3fb950" stroke-opacity="0.85"/><text x="318" y="237" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">23 patterns · 23 real bugs</text>
+    <rect x="459" y="214" width="223" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#58a6ff" stroke-opacity="0.85"/><text x="570.5" y="237" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">Tests for every lesson</text>
+  <text x="48" y="282" font-size="14" fill="#8b949e">C# · .NET 8 · Creational · Structural · Behavioral · interview questions</text>
+</svg>

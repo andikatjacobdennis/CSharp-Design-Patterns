@@ -1,12 +1,17 @@
 # Abstract Factory
 
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Factory Method](../../Creational/FactoryMethod) · [Builder →](../../Creational/Builder)</sub>
+
+<a href="https://www.youtube.com/watch?v=xBnOKKr4cvQ"><img src="https://img.youtube.com/vi/xBnOKKr4cvQ/maxresdefault.jpg" width="560" alt="Watch the lesson: Abstract Factory in C# Explained with Light and Dark Themes"></a>
+
 ▶ **Watch the lesson:** [Abstract Factory in C# Explained with Light and Dark Themes](https://www.youtube.com/watch?v=xBnOKKr4cvQ)
 
 Why does a dark settings screen end up with a white text box, even though the code compiles? We run real code with that bug, find out why it happens, fix it one small step at a time with the Abstract Factory pattern, and look at the trade-off it brings. Then three interview questions, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -45,4 +50,9 @@ dotnet test AbstractFactory.Tests
 2. Switch to the factory: every screen asks one IThemeFactory for both controls.
 3. Add High Contrast: one new factory and its controls, plus one line in the selector.
 
-Setup: a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+> [!NOTE]
+> **Setup:** a .NET 8 console project (C# 12), with implicit usings on. Build the before and after examples as separate projects. Numbers print in your computer's own regional format, so you may see a comma where the video shows a decimal point.
+
+---
+
+<sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Factory Method](../../Creational/FactoryMethod) · [Builder →](../../Creational/Builder)</sub>
