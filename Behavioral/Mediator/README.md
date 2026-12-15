@@ -51,3 +51,5 @@ dotnet test Mediator.Tests
 ---
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Iterator](../../Behavioral/Iterator) · [Memento →](../../Behavioral/Memento)</sub>
+
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>

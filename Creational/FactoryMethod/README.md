@@ -56,3 +56,5 @@ dotnet test FactoryMethod.Tests
 ---
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Singleton](../../Creational/Singleton) · [Abstract Factory →](../../Creational/AbstractFactory)</sub>
+
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>

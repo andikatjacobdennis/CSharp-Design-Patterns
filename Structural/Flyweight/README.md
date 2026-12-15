@@ -51,3 +51,5 @@ dotnet test Flyweight.Tests
 ---
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Facade](../../Structural/Facade) · [Proxy →](../../Structural/Proxy)</sub>
+
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>

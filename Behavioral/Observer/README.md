@@ -56,3 +56,5 @@ dotnet test Observer.Tests
 ---
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Memento](../../Behavioral/Memento) · [State →](../../Behavioral/State)</sub>
+
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>

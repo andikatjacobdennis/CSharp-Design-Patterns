@@ -51,3 +51,5 @@ dotnet test State.Tests
 ---
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Observer](../../Behavioral/Observer) · [Strategy →](../../Behavioral/Strategy)</sub>
+
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>

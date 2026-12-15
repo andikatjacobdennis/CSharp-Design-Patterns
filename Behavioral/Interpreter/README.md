@@ -56,3 +56,5 @@ dotnet test Interpreter.Tests
 ---
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Command](../../Behavioral/Command) · [Iterator →](../../Behavioral/Iterator)</sub>
+
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>

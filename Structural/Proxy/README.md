@@ -51,3 +51,5 @@ dotnet test Proxy.Tests
 ---
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Flyweight](../../Structural/Flyweight) · [Chain of Responsibility →](../../Behavioral/Chain%20of%20Responsibility)</sub>
+
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>
