@@ -52,4 +52,4 @@ dotnet test Builder.Tests
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Abstract Factory](../../Creational/AbstractFactory) · [Prototype →](../../Creational/Prototype)</sub>
 
-<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ) · YouTube: [@Ajdcode](https://www.youtube.com/@Ajdcode)</sub>
