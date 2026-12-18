@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [Factory Method →](../../Creational/FactoryMethod)</sub>
 
-<a href="https://www.youtube.com/watch?v=BsbVcW7aFsM"><img src="https://img.youtube.com/vi/BsbVcW7aFsM/maxresdefault.jpg" width="560" alt="Watch the lesson: Singleton in C# Explained: One Settings Object, and Why Many Teams Avoid It"></a>
+<a href="https://www.youtube.com/watch?v=BsbVcW7aFsM&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/BsbVcW7aFsM/maxresdefault.jpg" width="560" alt="Watch the lesson: Singleton in C# Explained: One Settings Object, and Why Many Teams Avoid It"></a>
 
-▶ **Watch the lesson:** [Singleton in C# Explained: One Settings Object, and Why Many Teams Avoid It](https://www.youtube.com/watch?v=BsbVcW7aFsM)
+▶ **Watch the lesson:** [Singleton in C# Explained: One Settings Object, and Why Many Teams Avoid It](https://www.youtube.com/watch?v=BsbVcW7aFsM&list=PLOjjg95H4i1g)
 
 The user picks a light theme, the settings page agrees, but the header stays dark. We run real code with that bug, see why two copies of the settings caused it, and fix it with the Singleton pattern: a private constructor, and one instance created safely, once, with `Lazy<T>`. Then the honest part: why many teams avoid singletons, and the one-instance alternative they use instead. Three interview questions at the end, with time to think.
 

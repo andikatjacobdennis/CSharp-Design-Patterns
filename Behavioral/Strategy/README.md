@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← State](../../Behavioral/State) · [Template Method →](../../Behavioral/Template)</sub>
 
-<a href="https://www.youtube.com/watch?v=q2sfsntsJ2U"><img src="https://img.youtube.com/vi/q2sfsntsJ2U/maxresdefault.jpg" width="560" alt="Watch the lesson: Strategy in C# Explained: Swap the Rule, Not the Code"></a>
+<a href="https://www.youtube.com/watch?v=q2sfsntsJ2U&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/q2sfsntsJ2U/maxresdefault.jpg" width="560" alt="Watch the lesson: Strategy in C# Explained: Swap the Rule, Not the Code"></a>
 
-▶ **Watch the lesson:** [Strategy in C# Explained: Swap the Rule, Not the Code](https://www.youtube.com/watch?v=q2sfsntsJ2U)
+▶ **Watch the lesson:** [Strategy in C# Explained: Swap the Rule, Not the Code](https://www.youtube.com/watch?v=q2sfsntsJ2U&list=PLOjjg95H4i1g)
 
 A new overnight shipping option went live, and it was free, by accident. We run real code with that bug, see how a default branch in a switch swallowed the missing price, and fix it with the Strategy pattern: each option is a class with its own price rule, so an option can't exist without one. Then when a lambda is enough, and the strategies in .NET sorting and LINQ. Three interview questions at the end, with time to think.
 

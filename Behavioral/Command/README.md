@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Chain of Responsibility](../../Behavioral/Chain%20of%20Responsibility) · [Interpreter →](../../Behavioral/Interpreter)</sub>
 
-<a href="https://www.youtube.com/watch?v=U5Sx0oHEjUI"><img src="https://img.youtube.com/vi/U5Sx0oHEjUI/maxresdefault.jpg" width="560" alt="Watch the lesson: Command in C# Explained: Build Undo That Actually Works"></a>
+<a href="https://www.youtube.com/watch?v=U5Sx0oHEjUI&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/U5Sx0oHEjUI/maxresdefault.jpg" width="560" alt="Watch the lesson: Command in C# Explained: Build Undo That Actually Works"></a>
 
-▶ **Watch the lesson:** [Command in C# Explained: Build Undo That Actually Works](https://www.youtube.com/watch?v=U5Sx0oHEjUI)
+▶ **Watch the lesson:** [Command in C# Explained: Build Undo That Actually Works](https://www.youtube.com/watch?v=U5Sx0oHEjUI&list=PLOjjg95H4i1g)
 
 We type two words and press undo twice; the second undo says there's nothing to undo. We run real code with that bug, see why remembering one last action isn't enough, and fix it with the Command pattern: every action is an object that knows how to undo itself, kept in a history stack. Then redo, macros, queues, and the ICommand interface in .NET user interfaces. Three interview questions at the end, with time to think.
 

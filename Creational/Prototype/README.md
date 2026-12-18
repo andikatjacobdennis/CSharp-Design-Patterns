@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Builder](../../Creational/Builder) · [Adapter →](../../Structural/Adapter)</sub>
 
-<a href="https://www.youtube.com/watch?v=qk_vTJkXmfc"><img src="https://img.youtube.com/vi/qk_vTJkXmfc/maxresdefault.jpg" width="560" alt="Watch the lesson: Prototype in C# Explained: Shallow Copy vs Deep Copy, the Bug Interviewers Love"></a>
+<a href="https://www.youtube.com/watch?v=qk_vTJkXmfc&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/qk_vTJkXmfc/maxresdefault.jpg" width="560" alt="Watch the lesson: Prototype in C# Explained: Shallow Copy vs Deep Copy, the Bug Interviewers Love"></a>
 
-▶ **Watch the lesson:** [Prototype in C# Explained: Shallow Copy vs Deep Copy, the Bug Interviewers Love](https://www.youtube.com/watch?v=qk_vTJkXmfc)
+▶ **Watch the lesson:** [Prototype in C# Explained: Shallow Copy vs Deep Copy, the Bug Interviewers Love](https://www.youtube.com/watch?v=qk_vTJkXmfc&list=PLOjjg95H4i1g)
 
 We copy last week's meeting, add someone to the copy, and they show up in the original too. We run real code with that bug, see exactly why a shallow copy caused it, and fix it with the Prototype pattern: the object copies itself, copying what can change and sharing what can't. Then templates, and the .NET facts interviewers ask about: ICloneable, Array.Clone and records' with expressions. Three interview questions at the end, with time to think.
 

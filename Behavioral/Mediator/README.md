@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Iterator](../../Behavioral/Iterator) · [Memento →](../../Behavioral/Memento)</sub>
 
-<a href="https://www.youtube.com/watch?v=A1IWvDNM5tg"><img src="https://img.youtube.com/vi/A1IWvDNM5tg/maxresdefault.jpg" width="560" alt="Watch the lesson: Mediator in C# Explained: Stop Form Controls Talking to Each Other"></a>
+<a href="https://www.youtube.com/watch?v=A1IWvDNM5tg&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/A1IWvDNM5tg/maxresdefault.jpg" width="560" alt="Watch the lesson: Mediator in C# Explained: Stop Form Controls Talking to Each Other"></a>
 
-▶ **Watch the lesson:** [Mediator in C# Explained: Stop Form Controls Talking to Each Other](https://www.youtube.com/watch?v=A1IWvDNM5tg)
+▶ **Watch the lesson:** [Mediator in C# Explained: Stop Form Controls Talking to Each Other](https://www.youtube.com/watch?v=A1IWvDNM5tg&list=PLOjjg95H4i1g)
 
 A customer switches from delivery to pickup; the address box switches off, but they're still charged for delivery. We run real code with that bug, see why controls that update each other directly missed it, and fix it with the Mediator pattern: each control reports to the checkout form, and the form works everything out in one place. Then we add gift wrap with one small control and one rule. Three interview questions at the end, with time to think.
 

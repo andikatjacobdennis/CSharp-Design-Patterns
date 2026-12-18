@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Singleton](../../Creational/Singleton) · [Abstract Factory →](../../Creational/AbstractFactory)</sub>
 
-<a href="https://www.youtube.com/watch?v=TLmXzwZRsqE"><img src="https://img.youtube.com/vi/TLmXzwZRsqE/maxresdefault.jpg" width="560" alt="Watch the lesson: Factory Method in C# Explained: Report Exporters, Step by Step"></a>
+<a href="https://www.youtube.com/watch?v=TLmXzwZRsqE&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/TLmXzwZRsqE/maxresdefault.jpg" width="560" alt="Watch the lesson: Factory Method in C# Explained: Report Exporters, Step by Step"></a>
 
-▶ **Watch the lesson:** [Factory Method in C# Explained: Report Exporters, Step by Step](https://www.youtube.com/watch?v=TLmXzwZRsqE)
+▶ **Watch the lesson:** [Factory Method in C# Explained: Report Exporters, Step by Step](https://www.youtube.com/watch?v=TLmXzwZRsqE&list=PLOjjg95H4i1g)
 
 We ask for a Markdown report, and it's saved as sales.txt. We run real code with that bug, see how two switch statements drifted apart, and fix it one small step at a time with the Factory Method pattern. Then we add an HTML report without changing any existing format or exporter, and talk about when passing an object in is simpler. Three interview questions at the end, with time to think.
 

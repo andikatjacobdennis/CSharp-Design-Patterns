@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Prototype](../../Creational/Prototype) · [Bridge →](../../Structural/Bridge)</sub>
 
-<a href="https://www.youtube.com/watch?v=giufuzYdNO4"><img src="https://img.youtube.com/vi/giufuzYdNO4/maxresdefault.jpg" width="560" alt="Watch the lesson: Why Did This £49.99 Order Charge Only 49p? · C# Adapter Pattern"></a>
+<a href="https://www.youtube.com/watch?v=giufuzYdNO4&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/giufuzYdNO4/maxresdefault.jpg" width="560" alt="Watch the lesson: Why Did This £49.99 Order Charge Only 49p? · C# Adapter Pattern"></a>
 
-▶ **Watch the lesson:** [Why Did This £49.99 Order Charge Only 49p? · C# Adapter Pattern](https://www.youtube.com/watch?v=giufuzYdNO4)
+▶ **Watch the lesson:** [Why Did This £49.99 Order Charge Only 49p? · C# Adapter Pattern](https://www.youtube.com/watch?v=giufuzYdNO4&list=PLOjjg95H4i1g)
 
 An order of £49.99 is charged as 49p. We run real code with that bug, see how calling a payment partner's client directly caused it, and fix it with the Adapter pattern: one small class that converts our decimal amounts to their pence, once. Then a fake gateway for tests, and the honest limits of adapters. Three interview questions at the end, with time to think.
 

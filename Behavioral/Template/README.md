@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Strategy](../../Behavioral/Strategy) · [Visitor →](../../Behavioral/Visitor)</sub>
 
-<a href="https://www.youtube.com/watch?v=beTv62Bh7T0"><img src="https://img.youtube.com/vi/beTv62Bh7T0/maxresdefault.jpg" width="560" alt="Watch the lesson: Template Method in C# Explained: One Set of Steps, Many Importers"></a>
+<a href="https://www.youtube.com/watch?v=beTv62Bh7T0&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/beTv62Bh7T0/maxresdefault.jpg" width="560" alt="Watch the lesson: Template Method in C# Explained: One Set of Steps, Many Importers"></a>
 
-▶ **Watch the lesson:** [Template Method in C# Explained: One Set of Steps, Many Importers](https://www.youtube.com/watch?v=beTv62Bh7T0)
+▶ **Watch the lesson:** [Template Method in C# Explained: One Set of Steps, Many Importers](https://www.youtube.com/watch?v=beTv62Bh7T0&list=PLOjjg95H4i1g)
 
 The CSV import skips a record with a negative age; the JSON import saves it. We run real code with that bug (a simple CSV reader: one record per line, no quoted fields), see how two copies of the same steps drifted apart, and fix it with the Template Method pattern: the base class owns the steps and the check, and each importer only fills in how to read its format. Then we add an XML importer that gets the check for free. Three interview questions at the end, with time to think.
 

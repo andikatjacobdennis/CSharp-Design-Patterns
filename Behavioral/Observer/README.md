@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Memento](../../Behavioral/Memento) · [State →](../../Behavioral/State)</sub>
 
-<a href="https://www.youtube.com/watch?v=NuA5nDVQUac"><img src="https://img.youtube.com/vi/NuA5nDVQUac/maxresdefault.jpg" width="560" alt="Watch the lesson: C# Events: Add a Subscriber Without Editing Order · Observer Pattern"></a>
+<a href="https://www.youtube.com/watch?v=NuA5nDVQUac&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/NuA5nDVQUac/maxresdefault.jpg" width="560" alt="Watch the lesson: C# Events: Add a Subscriber Without Editing Order · Observer Pattern"></a>
 
-▶ **Watch the lesson:** [C# Events: Add a Subscriber Without Editing Order · Observer Pattern](https://www.youtube.com/watch?v=NuA5nDVQUac)
+▶ **Watch the lesson:** [C# Events: Add a Subscriber Without Editing Order · Observer Pattern](https://www.youtube.com/watch?v=NuA5nDVQUac&list=PLOjjg95H4i1g)
 
 Every new reaction to an order shipping, an email, analytics, loyalty points, means editing the Order class again. We run real code, see why the order knowing every service is the problem, and fix it with the Observer pattern, using C# events: the order announces it shipped, and services subscribe themselves. Then the memory leak from forgotten subscriptions, and observer versus publish-subscribe. Three interview questions at the end, with time to think.
 

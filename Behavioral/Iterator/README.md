@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Interpreter](../../Behavioral/Interpreter) · [Mediator →](../../Behavioral/Mediator)</sub>
 
-<a href="https://www.youtube.com/watch?v=E6yj3bbfig8"><img src="https://img.youtube.com/vi/E6yj3bbfig8/maxresdefault.jpg" width="560" alt="Watch the lesson: Iterator in C# Explained: IEnumerable, yield return, and a Playlist Bug"></a>
+<a href="https://www.youtube.com/watch?v=E6yj3bbfig8&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/E6yj3bbfig8/maxresdefault.jpg" width="560" alt="Watch the lesson: Iterator in C# Explained: IEnumerable, yield return, and a Playlist Bug"></a>
 
-▶ **Watch the lesson:** [Iterator in C# Explained: IEnumerable, yield return, and a Playlist Bug](https://www.youtube.com/watch?v=E6yj3bbfig8)
+▶ **Watch the lesson:** [Iterator in C# Explained: IEnumerable, yield return, and a Playlist Bug](https://www.youtube.com/watch?v=E6yj3bbfig8&list=PLOjjg95H4i1g)
 
 Viewing a playlist A to Z quietly changes the order it plays in. We run real code with that bug, see why handing out the List let a screen sort the playlist itself, and fix it with the Iterator pattern, which C# has built in: IEnumerable, GetEnumerator and yield return. Then lazy iteration, and what happens when you change a List while looping over it. Three interview questions at the end, with time to think.
 

@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Composite](../../Structural/Composite) · [Facade →](../../Structural/Facade)</sub>
 
-<a href="https://www.youtube.com/watch?v=bjV5zLPAso4"><img src="https://img.youtube.com/vi/bjV5zLPAso4/maxresdefault.jpg" width="560" alt="Watch the lesson: Decorator in C# Explained: Add Caching and Logging Without Touching the Class"></a>
+<a href="https://www.youtube.com/watch?v=bjV5zLPAso4&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/bjV5zLPAso4/maxresdefault.jpg" width="560" alt="Watch the lesson: Decorator in C# Explained: Add Caching and Logging Without Touching the Class"></a>
 
-▶ **Watch the lesson:** [Decorator in C# Explained: Add Caching and Logging Without Touching the Class](https://www.youtube.com/watch?v=bjV5zLPAso4)
+▶ **Watch the lesson:** [Decorator in C# Explained: Add Caching and Logging Without Touching the Class](https://www.youtube.com/watch?v=bjV5zLPAso4&list=PLOjjg95H4i1g)
 
 The product page may show a saved price; checkout must not. It did. We run real code with that bug, see how caching built into the service (with a flag nobody remembered) caused it, and fix it with the Decorator pattern: the core does one job, and caching and logging are wrappers each caller chooses. Then why the order of wrappers matters, and the decorators already in .NET. Three interview questions at the end, with time to think.
 

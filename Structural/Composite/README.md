@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Bridge](../../Structural/Bridge) · [Decorator →](../../Structural/Decorator)</sub>
 
-<a href="https://www.youtube.com/watch?v=MdeWBjWQk5A"><img src="https://img.youtube.com/vi/MdeWBjWQk5A/maxresdefault.jpg" width="560" alt="Watch the lesson: Composite in C# Explained: Bundles Inside Bundles, One Simple Total"></a>
+<a href="https://www.youtube.com/watch?v=MdeWBjWQk5A&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/MdeWBjWQk5A/maxresdefault.jpg" width="560" alt="Watch the lesson: Composite in C# Explained: Bundles Inside Bundles, One Simple Total"></a>
 
-▶ **Watch the lesson:** [Composite in C# Explained: Bundles Inside Bundles, One Simple Total](https://www.youtube.com/watch?v=MdeWBjWQk5A)
+▶ **Watch the lesson:** [Composite in C# Explained: Bundles Inside Bundles, One Simple Total](https://www.youtube.com/watch?v=MdeWBjWQk5A&list=PLOjjg95H4i1g)
 
 A cart with a bundle inside a bundle shows a total that's 70 too low. We run real code with that bug, see why type checks that look one level deep missed it, and fix it with the Composite pattern: single items and bundles share one interface, and a bundle's price is the sum of its children, at any depth. Then the safety-or-transparency choice and what can go wrong with trees. Three interview questions at the end, with time to think.
 

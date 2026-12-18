@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Observer](../../Behavioral/Observer) · [Strategy →](../../Behavioral/Strategy)</sub>
 
-<a href="https://www.youtube.com/watch?v=fsIo678-unM"><img src="https://img.youtube.com/vi/fsIo678-unM/maxresdefault.jpg" width="560" alt="Watch the lesson: State in C# Explained: An Order Workflow Without the Switch Statements"></a>
+<a href="https://www.youtube.com/watch?v=fsIo678-unM&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/fsIo678-unM/maxresdefault.jpg" width="560" alt="Watch the lesson: State in C# Explained: An Order Workflow Without the Switch Statements"></a>
 
-▶ **Watch the lesson:** [State in C# Explained: An Order Workflow Without the Switch Statements](https://www.youtube.com/watch?v=fsIo678-unM)
+▶ **Watch the lesson:** [State in C# Explained: An Order Workflow Without the Switch Statements](https://www.youtube.com/watch?v=fsIo678-unM&list=PLOjjg95H4i1g)
 
 A customer cancels an order that's already on the delivery van, and the system refunds them. We run real code with that bug, see how a default branch quietly allowed it, and fix it with the State pattern: one class for each status, refusing every action by default and allowing only what makes sense. Then we add delivery, and compare state with strategy. Three interview questions at the end, with time to think.
 

@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Command](../../Behavioral/Command) · [Iterator →](../../Behavioral/Iterator)</sub>
 
-<a href="https://www.youtube.com/watch?v=Kvz63qKKv4E"><img src="https://img.youtube.com/vi/Kvz63qKKv4E/maxresdefault.jpg" width="560" alt="Watch the lesson: Interpreter in C# Explained: Build a Tiny Calculator Language"></a>
+<a href="https://www.youtube.com/watch?v=Kvz63qKKv4E&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/Kvz63qKKv4E/maxresdefault.jpg" width="560" alt="Watch the lesson: Interpreter in C# Explained: Build a Tiny Calculator Language"></a>
 
-▶ **Watch the lesson:** [Interpreter in C# Explained: Build a Tiny Calculator Language](https://www.youtube.com/watch?v=Kvz63qKKv4E)
+▶ **Watch the lesson:** [Interpreter in C# Explained: Build a Tiny Calculator Language](https://www.youtube.com/watch?v=Kvz63qKKv4E&list=PLOjjg95H4i1g)
 
 Our calculator says 2 + 3 * 4 is 20. We run real code with that bug, see why reading left to right can't handle precedence, and fix it with the Interpreter pattern: one class for each rule of the language, and each sentence as a tree that evaluates itself. Then we add subtraction with one class, and look at expression trees in .NET. Three interview questions at the end, with time to think.
 

@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Template Method](../../Behavioral/Template)</sub>
 
-<a href="https://www.youtube.com/watch?v=d9HMX5tBcxc"><img src="https://img.youtube.com/vi/d9HMX5tBcxc/maxresdefault.jpg" width="560" alt="Watch the lesson: Visitor in C# Explained: Let the Compiler Find the Case You Forgot"></a>
+<a href="https://www.youtube.com/watch?v=d9HMX5tBcxc&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/d9HMX5tBcxc/maxresdefault.jpg" width="560" alt="Watch the lesson: Visitor in C# Explained: Let the Compiler Find the Case You Forgot"></a>
 
-▶ **Watch the lesson:** [Visitor in C# Explained: Let the Compiler Find the Case You Forgot](https://www.youtube.com/watch?v=d9HMX5tBcxc)
+▶ **Watch the lesson:** [Visitor in C# Explained: Let the Compiler Find the Case You Forgot](https://www.youtube.com/watch?v=d9HMX5tBcxc&list=PLOjjg95H4i1g)
 
 We start selling speakers; tax is right, but shipping comes out free. We run real code with that bug, see why C# can't warn about a missing case in an open class hierarchy, and fix it with the Visitor pattern: one class for each operation, with one Visit method for each kind of item, so a missing case is a build error. Then double dispatch, the visitor's trade-off, and when pattern matching is the better choice. The last lecture of the series, with three interview questions at the end.
 

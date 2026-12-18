@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Mediator](../../Behavioral/Mediator) · [Observer →](../../Behavioral/Observer)</sub>
 
-<a href="https://www.youtube.com/watch?v=dkRmEGpRnxQ"><img src="https://img.youtube.com/vi/dkRmEGpRnxQ/maxresdefault.jpg" width="560" alt="Watch the lesson: Memento in C# Explained: Save and Restore State Without Breaking Encapsulation"></a>
+<a href="https://www.youtube.com/watch?v=dkRmEGpRnxQ&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/dkRmEGpRnxQ/maxresdefault.jpg" width="560" alt="Watch the lesson: Memento in C# Explained: Save and Restore State Without Breaking Encapsulation"></a>
 
-▶ **Watch the lesson:** [Memento in C# Explained: Save and Restore State Without Breaking Encapsulation](https://www.youtube.com/watch?v=dkRmEGpRnxQ)
+▶ **Watch the lesson:** [Memento in C# Explained: Save and Restore State Without Breaking Encapsulation](https://www.youtube.com/watch?v=dkRmEGpRnxQ&list=PLOjjg95H4i1g)
 
 We restore a saved draft; the text goes back, but the cursor is left past the end, and the next key press would crash. We run real code with that bug, see why saving only some public fields caused it, and fix it with the Memento pattern: the editor packs its whole state into a snapshot that only it can open, and a history keeps the snapshots. Then memento versus command for undo. Three interview questions at the end, with time to think.
 

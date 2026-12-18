@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Abstract Factory](../../Creational/AbstractFactory) · [Prototype →](../../Creational/Prototype)</sub>
 
-<a href="https://www.youtube.com/watch?v=0JLPbQsuqLk"><img src="https://img.youtube.com/vi/0JLPbQsuqLk/maxresdefault.jpg" width="560" alt="Watch the lesson: Builder in C# Explained: Stop Swapping Constructor Arguments"></a>
+<a href="https://www.youtube.com/watch?v=0JLPbQsuqLk&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/0JLPbQsuqLk/maxresdefault.jpg" width="560" alt="Watch the lesson: Builder in C# Explained: Stop Swapping Constructor Arguments"></a>
 
-▶ **Watch the lesson:** [Builder in C# Explained: Stop Swapping Constructor Arguments](https://www.youtube.com/watch?v=0JLPbQsuqLk)
+▶ **Watch the lesson:** [Builder in C# Explained: Stop Swapping Constructor Arguments](https://www.youtube.com/watch?v=0JLPbQsuqLk&list=PLOjjg95H4i1g)
 
 Our newsletter went out marked urgent, with its HTML shown as plain text, and the code compiled without a warning. We run real code with that bug, see how two swapped bools caused it, and fix it step by step with the Builder pattern: named steps, related values set together, and a Build method that refuses a broken email. Then when required properties are the simpler choice. Three interview questions at the end, with time to think.
 

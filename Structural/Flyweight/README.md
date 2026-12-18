@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Facade](../../Structural/Facade) · [Proxy →](../../Structural/Proxy)</sub>
 
-<a href="https://www.youtube.com/watch?v=v_lMzftp658"><img src="https://img.youtube.com/vi/v_lMzftp658/maxresdefault.jpg" width="560" alt="Watch the lesson: Flyweight in C# Explained: 2,000 Trees, 3 Textures"></a>
+<a href="https://www.youtube.com/watch?v=v_lMzftp658&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/v_lMzftp658/maxresdefault.jpg" width="560" alt="Watch the lesson: Flyweight in C# Explained: 2,000 Trees, 3 Textures"></a>
 
-▶ **Watch the lesson:** [Flyweight in C# Explained: 2,000 Trees, 3 Textures](https://www.youtube.com/watch?v=v_lMzftp658)
+▶ **Watch the lesson:** [Flyweight in C# Explained: 2,000 Trees, 3 Textures](https://www.youtube.com/watch?v=v_lMzftp658&list=PLOjjg95H4i1g)
 
 A map with 2,000 trees holds 2,000 texture buffers for just three pictures. We run real code, count the buffers and read the managed heap, then fix it with the Flyweight pattern: shared, read-only tree types handed out by a small factory, and trees that keep only their position. Intrinsic and extrinsic state explained, and why string interning in .NET works the same way. Three interview questions at the end, with time to think.
 

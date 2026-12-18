@@ -2,9 +2,9 @@
 
 <sub>[↑ All 23 patterns](../../README.md#the-lessons) · [← Adapter](../../Structural/Adapter) · [Composite →](../../Structural/Composite)</sub>
 
-<a href="https://www.youtube.com/watch?v=zNMAfy5-hMA"><img src="https://img.youtube.com/vi/zNMAfy5-hMA/maxresdefault.jpg" width="560" alt="Watch the lesson: Bridge in C# Explained: Stop the Class Explosion"></a>
+<a href="https://www.youtube.com/watch?v=zNMAfy5-hMA&list=PLOjjg95H4i1g"><img src="https://img.youtube.com/vi/zNMAfy5-hMA/maxresdefault.jpg" width="560" alt="Watch the lesson: Bridge in C# Explained: Stop the Class Explosion"></a>
 
-▶ **Watch the lesson:** [Bridge in C# Explained: Stop the Class Explosion](https://www.youtube.com/watch?v=zNMAfy5-hMA)
+▶ **Watch the lesson:** [Bridge in C# Explained: Stop the Class Explosion](https://www.youtube.com/watch?v=zNMAfy5-hMA&list=PLOjjg95H4i1g)
 
 We send the same text as an alert and as a reminder; one is shortened to fit, the other isn't. We run real code with that bug, see how one class for every message and channel caused it, and fix it with the Bridge pattern: message kinds on one side, channels on the other, joined by a reference. Then we add push notifications with one class. Three interview questions at the end, with time to think.
 
